@@ -116,6 +116,7 @@ export function RootLayout() {
                 <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
                 <li><Link to="/services" className="hover:text-white transition-colors">Services</Link></li>
                 <li><Link to="/pricing" className="hover:text-white transition-colors">Pricing</Link></li>
+                <li><Link to="/public-notices" className="hover:text-white transition-colors">Public Notices</Link></li>
               </ul>
             </div>
 
